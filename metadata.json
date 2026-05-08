@@ -1,0 +1,13 @@
+{
+  "name": "McAffey's GRAM",
+  "description": "Your friendly AI learning companion that keeps memories, tracks streaks, and generates flashcards.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI learning companion with memory",
+    "Spaced repetition flashcards",
+    "Daily study streaks",
+    "Multi-modal input (Voice, Image, Files)"
+  ]
+}

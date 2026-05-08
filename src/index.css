@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "system-ui", "-apple-system", "sans-serif";
+  --font-serif: "Space Grotesk", "Outfit", "system-ui", "sans-serif";
+}
+
+@layer base {
+  body {
+    @apply bg-[#FFFBEB] text-slate-800;
+  }
+}
+
+.perspective-1000 { perspective: 1000px; }
+.backface-hidden { backface-visibility: hidden; }
